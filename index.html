@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raíces Vivas | Quiénes Somos - Talento Rural, Impacto Real</title>
+    <style>
+        /* Definición de Colores y Estilos Base (POUR: Perceptible, Comprensible) */
+        :root {
+            --terracota: #D2691E; /* Color artesanal principal */
+            --verde-obscuro: #1B3022; /* Texto con alto contraste */
+            --crema-suave: #FDF5E6; /* Fondo suave para la vista */
+            --blanco-puro: #FFFFFF;
+        }
+
+        body {
+            background-color: var(--crema-suave);
+            color: var(--verde-obscuro);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8; /* Mejor legibilidad */
+        }
+
+        /* Encabezado Principal */
+        header {
+            background-color: var(--blanco-puro);
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 6px solid var(--terracota);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--terracota);
+            margin: 0;
+            font-size: 3rem; /* Más grande y llamativo */
+            letter-spacing: -1px;
+        }
+
+        /* Navegación */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--verde-obscuro);
+            font-weight: bold;
+            margin: 0 18px;
+            padding: 8px 15px;
+            border-radius: 20px; /* Bordes redondeados */
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav a:hover, nav a.activo {
+            background-color: var(--terracota);
+            color: var(--blanco-puro);
+        }
+
+        /* Sección Hero (Imagen Principal) */
+        .hero {
+            background-color: #F4E1D2; /* Color de respaldo si no carga la imagen */
+            background-image: url('hero_inicio.jpg'); /* Imagen de una comunidad o familia artesana */
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blanco-puro);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .hero::before { /* Capa oscura para que el texto resalte (POUR: Perceptible) */
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.4);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.8rem;
+            margin: 0 0 15px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin: 0;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* Contenedor Principal de Contenido */
+        .contenedor-principal {
+            max-width: 900px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        /* Secciones de Contenido */
+        .seccion-info {
+            background-color: var(--blanco-puro);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+
+        .seccion-info h2 {
+            color: var(--terracota);
+            font-size: 2rem;
+            border-bottom: 3px solid var(--crema-suave);
+            padding-bottom: 15px;
+            margin-top: 0;
+        }
+
+        .seccion-info p {
+            margin-bottom: 20px;
+        }
+
+        /* Estilos para el Modelo Inclusivo (Lista Mejorada) */
+        .modelo-inclusivo {
+            list-style-type: none;
+            padding: 0;
+            display: grid; /* Grid para organizar en columnas si el espacio lo permite */
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .modelo-inclusivo li {
+            background-color: var(--crema-suave);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 6px solid var(--terracota);
+            transition: transform 0.2s;
+        }
+
+        .modelo-inclusivo li:hover {
+            transform: translateY(-5px);
+        }
+
+        .modelo-inclusivo strong {
+            color: var(--terracota);
+            font-size: 1.2rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* Pie de Página */
+        footer {
+            background-color: var(--verde-obscuro);
+            color: var(--crema-suave);
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.95rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        /* Pequeño ajuste para dispositivos móviles */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .hero { height: 300px; }
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .seccion-info { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Raíces Vivas</h1>
+        <nav>
+            <a href="index.html" class="activo">Quiénes Somos</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="suscripciones.html">Suscripciones</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Talento rural, impacto real.</h2>
+            <p>Conectamos historias, valoramos el arte y transformamos comunidades.</p>
+        </div>
+    </section>
+
+    <div class="contenedor-principal">
+        
+        <article class="seccion-info">
+            <h2>Nuestra Misión: Transformar para Impactar</h2>
+            <p>En **Raíces Vivas**, no solo vendemos artesanías; creemos firmemente en el poder de la transformación social. Nuestro proyecto nace con la misión clara de ser un puente directo y transparente entre el talento inigualable de las familias de artesanos rurales y tú, eliminando intermediarios innecesarios.</p>
+            <p>Nuestra **Promesa de Valor** es asegurar que cada productor reciba un **pago justo e inmediato** por su trabajo. Al comprar en Raíces Vivas, impactas positivamente y de forma directa en la economía del hogar de nuestros socios, valorando correctamente su herencia cultural y su dedicación.</p>
+        </article>
+
+        <article class="seccion-info">
+            <h2>Nuestro Modelo Inclusivo: Más que un Negocio</h2>
+            <p>Trabajamos de la mano con nuestro **Grupo Objetivo**: familias de artesanos rurales que poseen un talento extraordinario, pero que carecen de las herramientas para vender fuera de su localidad. Nuestra interacción se basa en tres pilares fundamentales:</p>
+            
+            <ul class="modelo-inclusivo">
+                <li>
+                    <strong>Capacitación y Calidad</strong>
+                    Talleres mensuales en la comunidad para estandarizar la calidad de los productos, respetando siempre las técnicas tradicionales.
+                </li>
+                <li>
+                    <strong>Logística Directa</strong>
+                    Recolectamos la mercancía directamente en el sitio de producción, facilitando la entrega y reduciendo costos para el artesano.
+                </li>
+                <li>
+                    <strong>Comunicación Constante</strong>
+                    Uso de canales sencillos por red móvil para coordinar pedidos y resolver dudas al instante, manteniendo una relación cercana y efectiva.
+                </li>
+                <li>
+                    <strong>Transparencia Total</strong>
+                    Nuestra mayor promesa: que tú sepas exactamente quién hizo tu producto, conectando tu hogar con la historia detrás de cada pieza.
+                </li>
+            </ul>
+        </article>
+
+    </div>
+
+    <footer>
+        <p>Raíces Vivas - Modelo de Negocio Inclusivo</p>
+        <p>Proyecto elaborado por Brenda Sofia Reynoso Soriano | 11 de marzo de 2026</p>
+    </footer>
+
+</body>
+</html>

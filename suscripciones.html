@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raíces Vivas | Suscripciones de Impacto</title>
+    <style>
+        :root {
+            --terracota: #D2691E;
+            --verde: #1B3022;
+            --crema: #FDF5E6;
+            --blanco: #FFFFFF;
+        }
+        body {
+            background-color: var(--crema);
+            color: var(--verde);
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--blanco);
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 6px solid var(--terracota);
+        }
+        h1 { color: var(--terracota); margin: 0; font-size: 2.5rem; }
+        nav { margin-top: 15px; }
+        nav a {
+            text-decoration: none;
+            color: var(--verde);
+            font-weight: bold;
+            margin: 0 15px;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+        nav a:hover { background: var(--terracota); color: white; }
+
+        .hero-suscrip {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(27, 48, 34, 0.8), rgba(27, 48, 34, 0.8)), url('hero_inicio.jpg');
+            background-size: cover;
+            color: white;
+        }
+
+        .contenedor-planes {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .plan {
+            background: var(--blanco);
+            border-radius: 15px;
+            padding: 40px 30px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 10px solid var(--terracota);
+            transition: transform 0.3s;
+        }
+        .plan:hover { transform: scale(1.05); }
+        
+        .plan h3 { font-size: 2rem; margin: 0; color: var(--terracota); }
+        .idioma { font-style: italic; color: #777; margin-bottom: 20px; display: block; }
+        .plan ul { list-style: none; padding: 0; margin: 25px 0; text-align: left; }
+        .plan li { margin-bottom: 12px; padding-left: 25px; position: relative; }
+        .plan li::before { content: '✓'; position: absolute; left: 0; color: var(--terracota); font-weight: bold; }
+        
+        .btn-cotizar {
+            background: var(--verde);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: block;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .btn-cotizar:hover { background: var(--terracota); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Raíces Vivas</h1>
+        <nav>
+            <a href="index.html">Quiénes Somos</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="suscripciones.html" style="background: var(--terracota); color: white;">Suscripciones</a>
+        </nav>
+    </header>
+
+    <section class="hero-suscrip">
+        <h2>Suscripciones Corporativas</h2>
+        <p>Asegura compras constantes por volumen y genera un impacto sostenible en las comunidades rurales[cite: 23, 24].</p>
+    </section>
+
+    <div class="contenedor-planes">
+        <div class="plan">
+            <h3>YOLOTL</h3>
+            <span class="idioma">(Náhuatl: Corazón)</span>
+            <ul>
+                <li>3 piezas artesanales al mes</li>
+                <li>Decoración para oficinas</li>
+                <li>Historias de los artesanos</li>
+                <li>Ideal para PyMEs</li>
+            </ul>
+            <a href="#" class="btn-cotizar">Seleccionar Plan</a>
+        </div>
+
+        <div class="plan" style="border-top-color: var(--verde);">
+            <h3>KUXTAL</h3>
+            <span class="idioma">(Maya: Vida)</span>
+            <ul>
+                <li>15 regalos mensuales</li>
+                <li>Empaque personalizado</li>
+                <li>Logística directa incluida</li>
+                <li>Para Empresas Locales</li>
+            </ul>
+            <a href="#" class="btn-cotizar" style="background: var(--terracota);">Seleccionar Plan</a>
+        </div>
+
+        <div class="plan">
+            <h3>AMEYAL</h3>
+            <span class="idioma">(Náhuatl: Manantial)</span>
+            <ul>
+                <li>Ediciones limitadas</li>
+                <li>Catálogo premium</li>
+                <li>Reporte de impacto social</li>
+                <li>Grandes Corporativos</li>
+            </ul>
+            <a href="#" class="btn-cotizar">Seleccionar Plan</a>
+        </div>
+    </div>
+</body>
+</html>
